@@ -192,7 +192,7 @@ const PAPERS = [
 
 /* News — newest first. Prepend to add. -------------------------------- */
 const NEWS = [
-  { date: '2026-07-13', html: '📢 Call for papers! Co-hosting the <a href="https://lp4fm.github.io/" target="_blank" rel="noopener">Workshop on Linguistic Principles for Foundation Models (LP4FM)</a> — see the <a href="https://arxiv.org/abs/2605.09271" target="_blank" rel="noopener">position paper</a>. See you in Sydney!' },
+  { date: '2026-11-27', html: 'See you in Sydney! Welcome for any communication about LLM and Robot Use Agent. Co-hosting the <a href="https://lp4fm.github.io/" target="_blank" rel="noopener">Workshop on Linguistic Principles for Foundation Models (LP4FM)</a> — see the <a href="https://arxiv.org/abs/2605.09271" target="_blank" rel="noopener">position paper</a>. ' },
   { date: '2026-05-01', html: 'First-author paper rethinking the equivalence between <b>DPO and RLHF</b> accepted by <b>ICML 2026</b> as a <b>Spotlight</b> — congrats to all collaborators!' },
   { date: '2026-04-07', html: '<a href="https://arxiv.org/pdf/2506.11480" target="_blank" rel="noopener">LearnAlign</a> (reasoning-data selection for LLM post-training) accepted by <b>ACL 2026</b> Findings.' },
   { date: '2026-04-04', html: 'Released <a href="https://www.clawnet.hk/" target="_blank" rel="noopener">ClawNet</a>, our human-agent symbiosis framework from <b>HKGAI@HKUST</b> for AI-agent governance — <a href="https://arxiv.org/pdf/2604.19211" target="_blank" rel="noopener">technical report</a>.' },
